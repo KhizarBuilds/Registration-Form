@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form id="regForm">
+
+    <label>First Name</label><br>
+    <input type="text" id="fname">
+    <div id="fnameError"></div><br>
+
+    <label>Last Name</label><br>
+    <input type="text" id="lname"><br><br>
+
+    <label>Email</label><br>
+    <input type="text" id="email">
+    <div id="emailError"></div><br>
+
+    <label>Password</label><br>
+    <input type="password" id="password">
+    <div id="passwordError"></div><br>
+
+    <label>Confirm Password</label><br>
+    <input type="password" id="confirmPassword">
+    <div id="confirmPasswordError"></div><br>
+
+    <label>Gender</label><br>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <div id="genderError"></div><br>
+
+    <label>Country</label><br>
+    <select id="country">
+        <option value="">Select Country</option>
+        <option value="pakistan">Pakistan</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+    </select>
+    <div id="countryError"></div><br>
+
+    <input type="checkbox" id="terms"> I agree to Terms & Conditions
+    <div id="termsError"></div><br>
+
+    <button type="submit" id="submitBtn" disabled>Submit</button>
+
+</form>
+
+</body>
+<script src="./script.js"></script>
+</html>
